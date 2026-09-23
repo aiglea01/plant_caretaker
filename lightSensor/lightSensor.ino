@@ -1,15 +1,15 @@
 //LDRs
 //1 3
-//2 4
+// 2 
 const int pinLDR1 = A0; //arriba izquierda
-const int pinLDR2 = A1; //abajo izquierda
+const int pinLDR2 = A1; //abajo
 const int pinLDR3 = A2; //arriba derecha
-//const int pinLDR4 = A3; //abajo derecha
+
 
 int valorLDR1 = 0;
 int valorLDR2 = 0;
 int valorLDR3 = 0;
-//int valorLDR4 = 0;
+
 
 //SERVOS
 const int pinServoX = 9;  //base - horizontal
@@ -53,8 +53,7 @@ void loop() {
   Serial.print(valorLDR2);
   Serial.print(" | 3: ");
   Serial.print(valorLDR3);
-  //Serial.print(" | 4: ");
-  //Serial.print(valorLDR4);
+
   delay(50);
 
   int difX = (valorLDR1 - valorLDR2);  //base; izquierda - derecha
