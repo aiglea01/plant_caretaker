@@ -1,4 +1,4 @@
-# plant_caretaker (In development)
+# plant_caretaker
 Arduino project used to monitor the state of a plant using different parameters, such as humidity or light
 
 This repository contains the design and source code for an Arduino-based robotics project dedicated to plant maintenance. The system automates irrigation and environmental positioning to optimize growth conditions.
@@ -38,8 +38,6 @@ Power Supply: 9V Battery.
 
 ## Installation and Setup
 - Hardware Assembly: Connect the components according to the wiring diagrams provided in the repository.
-
-- Calibration: Use the calibration script to determine the dry and wet thresholds of your capacitive sensor.
 
 - Software Upload: Open the main source code in the Arduino IDE and upload it to the board.
 
